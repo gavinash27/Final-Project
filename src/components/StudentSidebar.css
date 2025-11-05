@@ -1,0 +1,46 @@
+.student-sidebar {
+  width: 220px;
+  background-color: #34495e; /* Dark blue-gray */
+  min-height: 100vh;
+  padding: 30px 20px;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers content horizontally */
+}
+
+.sidebar-heading {
+  color: #ecf0f1; /* Light text */
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+  text-align: center; /* Centers text */
+}
+
+.sidebar-list {
+  list-style: none;
+  padding: 0;
+  width: 100%; /* Make links take full sidebar width */
+}
+
+.sidebar-item {
+  margin-bottom: 20px;
+}
+
+.sidebar-link {
+  color: #ecf0f1;
+  text-decoration: none;
+  font-size: 18px;
+  display: block;
+  padding: 10px 15px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  text-align: center; /* Center link text */
+}
+
+.sidebar-link:hover {
+  background-color: #1abc9c; /* Turquoise hover */
+  color: #fff;
+}
